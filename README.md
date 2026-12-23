@@ -2,8 +2,6 @@ Symbolic Package for GNU Octave
 ===============================
 
 An implementation of a symbolic toolbox using SymPy.
-A lightweight interface that uses SymPy for symbolic math from Octave — suitable for experimenting with symbolic linear algebra, expressions and simple symbolic workflows.
-
 
 https://octave.sourceforge.io/symbolic
 
@@ -15,12 +13,6 @@ Goals
 -----
 
 Feature parity with the other symbolic toolboxes.
-
-Goals
-- Provide core symbolic functionality (diff, simplify, solve)
-- Maintain clean Python↔Octave communication using SymPy representations
-- Improve test coverage and cross-platform install experience
-
 
 ![Screenshot 1](/screenshot.png)
 
@@ -98,13 +90,15 @@ How to hack on the code:
 1.  Clone the repo with git (preferred, but you can use the "Download
     ZIP" instead if you want).
 
-2. Run Octave from the `inst/` directory so that Octave uses the package
-   source directly instead of an installed version. For example:
+2.  Start Octave in the `inst/` directory to work directly with the
+    source files.  It is safe to have the released package installed
+    as long as it is not loaded.  From the parent of the cloned
+    `symbolic` directory, run
 
-   ```sh
-   cd symbolic/inst
-   octave
-
+    ```sh
+    cd symbolic/inst
+    octave
+    ```
 
 
 
